@@ -1,11 +1,11 @@
 {
-  "latestVersion": "2.1.43",
-  "latestInstaller": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.43/OscGoesBrrr-windows-setup-2.1.43.exe",
+  "latestVersion": "2.1.44",
+  "latestInstaller": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.44/OscGoesBrrr-windows-setup-2.1.44.exe",
   "downloadUrls": {
-    "windowsSetup": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.43/OscGoesBrrr-windows-setup-2.1.43.exe",
-    "windowsPortable": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.43/OscGoesBrrr-windows-portable-2.1.43.exe",
-    "generic": "https://github.com/OscToys/OscGoesBrrr/releases/tag/v2.1.43",
-    "linuxAppImage": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.43/OscGoesBrrr-linux-2.1.43.AppImage",
-    "linuxRpm": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.43/OscGoesBrrr-linux-2.1.43.rpm"
+    "windowsSetup": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.44/OscGoesBrrr-windows-setup-2.1.44.exe",
+    "windowsPortable": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.44/OscGoesBrrr-windows-portable-2.1.44.exe",
+    "generic": "https://github.com/OscToys/OscGoesBrrr/releases/tag/v2.1.44",
+    "linuxAppImage": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.44/OscGoesBrrr-linux-2.1.44.AppImage",
+    "linuxRpm": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.44/OscGoesBrrr-linux-2.1.44.rpm"
   }
 }
