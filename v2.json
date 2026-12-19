@@ -40,41 +40,41 @@
       }
     },
     "stable": {
-      "version": "2.1.46",
-      "publishedAt": "2026-12-19T04:28:19Z",
-      "release": "https://github.com/OscToys/OscGoesBrrr/releases/tag/v2.1.46",
+      "version": "2.1.47",
+      "publishedAt": "2026-12-19T04:36:31Z",
+      "release": "https://github.com/OscToys/OscGoesBrrr/releases/tag/v2.1.47",
       "artifacts": {
         "windowsX64Setup": {
-          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.46/OscGoesBrrr-windows-setup-2.1.46.exe",
-          "size": 122432347
+          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.47/OscGoesBrrr-windows-setup-2.1.47.exe",
+          "size": 122432275
         },
         "windowsX64Portable": {
-          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.46/OscGoesBrrr-windows-portable-2.1.46.exe",
-          "size": 111433752
+          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.47/OscGoesBrrr-windows-portable-2.1.47.exe",
+          "size": 111435713
         },
         "macArm64Dmg": {
-          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.46/OscGoesBrrr-macos-arm64-2.1.46.dmg",
-          "size": 120748300
+          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.47/OscGoesBrrr-macos-arm64-2.1.47.dmg",
+          "size": 120748152
         },
         "macArm64Zip": {
-          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.46/OscGoesBrrr-macos-arm64-2.1.46.zip",
-          "size": 117079968
+          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.47/OscGoesBrrr-macos-arm64-2.1.47.zip",
+          "size": 117079935
         },
         "macX64Dmg": {
-          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.46/OscGoesBrrr-macos-x64-2.1.46.dmg",
-          "size": 127984224
+          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.47/OscGoesBrrr-macos-x64-2.1.47.dmg",
+          "size": 127985208
         },
         "macX64Zip": {
-          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.46/OscGoesBrrr-macos-x64-2.1.46.zip",
-          "size": 124325797
+          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.47/OscGoesBrrr-macos-x64-2.1.47.zip",
+          "size": 124325755
         },
         "linuxX64AppImage": {
-          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.46/OscGoesBrrr-linux-2.1.46.AppImage",
-          "size": 126912765
+          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.47/OscGoesBrrr-linux-2.1.47.AppImage",
+          "size": 126912847
         },
         "linuxX64Rpm": {
-          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.46/OscGoesBrrr-linux-2.1.46.rpm",
-          "size": 91054072
+          "url": "https://github.com/OscToys/OscGoesBrrr/releases/download/v2.1.47/OscGoesBrrr-linux-2.1.47.rpm",
+          "size": 91054996
         }
       }
     }
